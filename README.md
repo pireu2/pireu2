@@ -1,3 +1,20 @@
-## 👋 Hi:
- I am a Software Engineer Intern at Apple, a M.Sc Data Engineering and Analytics @ TUM and Computer Science Gradutate @ Technical University of Cluj-Napoca. </br><br> **I am open to**:<br>- any collaboration work<br>- projects(development or research)<br>- other opportunities<br><br>
+### Sebastian Duică
 
+Software Engineer Intern on the Wireless Data Science team at **Apple** in Munich and M.Sc. Data Engineering & Analytics student at **TUM**. Previously a Full Stack Software Engineer at **EY** in Cluj-Napoca (B.Sc. Computer Science, UTCN).
+
+- **Website:** [Sebastian Duică (pireu2.github.io)](https://pireu2.github.io/) · [Projects](https://pireu2.github.io/projects/) · [Personal](https://pireu2.github.io/personal/)
+- **LinkedIn:** [linkedin.com/in/duica-sebastian](https://www.linkedin.com/in/duica-sebastian/)
+
+#### What I work on
+- **Applied AI & Agents:** Multi-agent LLM workflows, hybrid vector/FTS retrieval (`pgvector`, SQLite FTS), and local inference pipelines.
+- **Full-Stack & Backend:** Production systems in C#/.NET Core, TypeScript, React, Next.js, and FastAPI.
+- **Data, Quant & Graphics:** High-throughput Python/C++ pipelines, algorithmic trading bots, and DirectX 12 ray tracing.
+
+#### Selected builds & placements
+- **[HRT × muniQuant](https://github.com/OnlyChuds/hrt-algo-arena)** · 1st Place Trading & 2nd Place Algo Design (Dec 2026)
+- **[ChronoLux Digital Twin](https://github.com/pireu2/chronolux)** · DirectX 12 / Unity HDRP ray-traced light dosimetry simulator (B.Sc. Thesis, 9.70)
+- **[Takt Engine](https://github.com/OnlyChuds/takt-engine)** · Agentic ERP procurement reconciliation (OpenAI × CSEE Hackathon)
+- **[Agentic Social Honeypot](https://github.com/OnlyChuds/agentic-social-honey-pot)** · 3rd Place, START Hack Munich (Nov 2026)
+- **[BuildStack](https://github.com/pireu2/buildstack)** · AI materials architect with LangGraph, FastAPI, and `pgvector`
+
+Open to Summer 2027 Software Engineering, Data Engineering, and Quant Engineering roles in Munich and beyond.
