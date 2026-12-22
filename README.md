@@ -4,7 +4,7 @@
 
 Software Engineer Intern on the Wireless Data Science team at <picture><source media="(prefers-color-scheme: dark)" srcset="https://pireu2.github.io/art/apple-light.svg" /><img src="https://pireu2.github.io/art/apple-dark.svg" alt="Apple" height="13" /></picture> **Apple** in Munich and M.Sc. Data Engineering & Analytics student at **TUM**. Previously a Full Stack Software Engineer at **EY** in Cluj-Napoca (B.Sc. Computer Science, UTCN).
 
-**[Website](https://pireu2.github.io/)** · **[Projects](https://pireu2.github.io/projects/)** · **[Personal](https://pireu2.github.io/personal/)** · **[CV](https://pireu2.github.io/Sebastian-Duica-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/duica-sebastian/)**
+**[Website](https://pireu2.github.io/)** · **[CV](https://pireu2.github.io/Sebastian-Duica-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/duica-sebastian/)**
 
 #### What I work on
 - **Applied AI & Agents:** Multi-agent LLM workflows, hybrid vector/FTS retrieval (`pgvector`, SQLite FTS), and local inference pipelines.
